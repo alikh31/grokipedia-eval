@@ -1,0 +1,22 @@
+{
+  "name": "grokipedia-eval",
+  "version": "1.0.0",
+  "description": "Node.js application to fetch and analyze articles from grokipedia",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "fetch": "node index.js"
+  },
+  "keywords": [
+    "grokipedia",
+    "wikipedia",
+    "scraper",
+    "articles"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/claude-code": "^2.0.36"
+  }
+}
